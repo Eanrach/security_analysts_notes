@@ -16,4 +16,5 @@
 - [DinodasRAT监测场景及处置建议一则.md](安全态势及相关规则/DinodasRAT监测场景及处置建议一则.md)
 - [README.md](安全态势及相关规则/README.md)
 - [rust命令注入、Dlink RCE利用检测规则2条.md](安全态势及相关规则/rust命令注入、Dlink%20RCE利用检测规则2条.md)
+- [每日信息流-2026-12-22.md](安全态势及相关规则/每日信息流-2026-12-22.md)
 <!-- AUTO-GENERATED-END -->
